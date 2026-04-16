@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Local env
+.env
+
+# Generated outputs
+checkpoint_api.pkl
+optimized_ai_jobs_api.json
+optimized_ai_jobs_api.csv
+api_ai_jobs_report.html
