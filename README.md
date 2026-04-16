@@ -29,7 +29,7 @@ This project scrapes freelance/remote jobs from multiple sources, classifies the
 
 ## Main Script
 
-- `new_free.py` (recommended)
+- `new_free.py`  or free_scrap.py(recommended)
 
 It performs:
 1. Scraping
